@@ -37,7 +37,7 @@ const services = [
 export default function Services(): JSX.Element {
   return (
     <Layout title="服务项目" description="我们提供的专业服务">
-      <div className="container" style={{padding: '4rem 1rem'}}>
+      <div className="container" style={{padding: '4rem 1rem', maxWidth: '1200px'}}>
         <h1 className="section-title">服务项目</h1>
         <p className="hero-subtitle">
           我们提供全方位的企业服务解决方案，助力您的业务发展

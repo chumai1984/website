@@ -10,6 +10,7 @@
 - ✅ **博客** - 企业动态和文章（自动生成列表）
 - ✅ **关于我们** - 企业介绍
 - ✅ **联系方式** - 联系信息和在线留言（微信推送）
+- ✅ **AI 智能客服** - Coze AI 驱动的智能问答（悬浮窗 + 独立页面）
 - ✅ **响应式设计** - 适配各种设备
 - ✅ **简约企业风格** - 纯 CSS 实现
 
@@ -125,6 +126,32 @@ url: 'https://your-domain.com',
 
 配置说明详见：`docs/Server酱配置说明.md`
 
+## AI 智能客服配置
+
+AI 聊天功能使用 [Coze](https://www.coze.cn/) 平台。
+
+**功能特性：**
+- 右侧悬浮聊天按钮（可配置位置）
+- 独立对话页面 `/ai-chat`
+- 基于企业知识库的智能问答
+
+**配置说明：**
+- 详细配置：`docs/AI聊天功能配置说明.md`
+- 位置调整：编辑 `src/theme/Root.tsx`
+- 颜色主题：修改 `primaryColor` 属性
+- API 配置：需要在 Vercel 设置 `COZE_API_KEY` 环境变量
+
+**快速调整位置：**
+```typescript
+// 编辑 src/theme/Root.tsx
+<ChatWidget
+  position={{
+    right: '20px',  // 距离右边
+    top: '50%',     // 垂直居中
+  }}
+/>
+```
+
 ## 部署
 
 ### Vercel（推荐）
@@ -155,6 +182,7 @@ url: 'https://your-domain.com',
 
 - [使用说明](docs/使用说明.md)
 - [Server酱配置说明](docs/Server酱配置说明.md)
+- [AI聊天功能配置说明](docs/AI聊天功能配置说明.md)
 
 ## 许可证
 
